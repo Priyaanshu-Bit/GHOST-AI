@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Ghost AI",
   description: "Real-time collaborative system design workspace",
+  verification: {
+    google: "oZO2hnE8UXziL2P5Ws1C-wrMO8yg6OP7BL46E8eIUCQ",
+  },
 };
 
 export default function RootLayout({
